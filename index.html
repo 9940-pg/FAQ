@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaaS Company - FAQ Section</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                    },
+                    animation: {
+                        float: 'float 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                    },
+                },
+            },
+        }
+    </script>
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8f9fa;
+        }
+    </style>
+</head>
+
+<body class="font-poppins">
+
+    <!-- Header -->
+    <header class="fixed w-full top-0 left-0 z-50 bg-white shadow-md">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-gray-800">SaaS Company</a>
+            <nav class="hidden md:flex space-x-6 text-gray-800">
+                <a href="#" class="hover:text-purple-700 transition border-b-2 border-transparent hover:border-purple-700 pb-1">Home</a>
+                <a href="#" class="hover:text-purple-700 transition border-b-2 border-transparent hover:border-purple-700 pb-1">About</a>
+                <a href="#" class="hover:text-purple-700 transition border-b-2 border-transparent hover:border-purple-700 pb-1">Services</a>
+                <a href="#" class="hover:text-purple-700 transition border-b-2 border-transparent hover:border-purple-700 pb-1">Case Studies</a>
+                <a href="#" class="hover:text-purple-700 transition border-b-2 border-transparent hover:border-purple-700 pb-1">Pricing</a>
+                <a href="#" class="hover:text-purple-700 transition border-b-2 border-transparent hover:border-purple-700 pb-1">Contact</a>
+            </nav>
+            <div class="md:hidden">
+                <button id="menu-btn" class="text-gray-800 focus:outline-none">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2"
+                        viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+            <nav class="flex flex-col space-y-2 px-4 py-4 text-gray-800">
+                <a href="#" class="hover:text-purple-700 transition">Home</a>
+                <a href="#" class="hover:text-purple-700 transition">About</a>
+                <a href="#" class="hover:text-purple-700 transition">Services</a>
+                <a href="#" class="hover:text-purple-700 transition">Case Studies</a>
+                <a href="#" class="hover:text-purple-700 transition">Pricing</a>
+                <a href="#" class="hover:text-purple-700 transition">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- FAQ Section -->
+    <div class="container mx-auto px-4 py-24">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+
+            <!-- Left Column: FAQ -->
+            <div class="space-y-4">
+                <div class="bg-white shadow-md rounded-lg overflow-hidden" data-aos="fade-right">
+                    <button class="w-full flex justify-between items-center p-4 cursor-pointer faq-btn">
+                        <h3 class="text-lg font-semibold text-[#FF5733]">What does CRM mean?</h3>
+                        <span class="text-xl">−</span>
+                    </button>
+                    <div class="faq-content px-4 pb-4 text-gray-600">
+                        CRM stands for Content Relationship Management. Using a CRM platform gives everyone involved in
+                        your business a way to manage customer interactions to increase growth.
+                    </div>
+                </div>
+
+                <div class="bg-white shadow-md rounded-lg overflow-hidden" data-aos="fade-right" data-aos-delay="100">
+                    <button class="w-full flex justify-between items-center p-4 cursor-pointer faq-btn">
+                        <h3 class="text-lg font-semibold">Is it really free to start?</h3>
+                        <span class="text-xl">+</span>
+                    </button>
+                    <div class="faq-content hidden px-4 pb-4 text-gray-600">
+                        Many CRM platforms offer free basic plans or trial periods. Check the specific details of each
+                        platform to find the best option for your business.
+                    </div>
+                </div>
+
+                <div class="bg-white shadow-md rounded-lg overflow-hidden" data-aos="fade-right" data-aos-delay="200">
+                    <button class="w-full flex justify-between items-center p-4 cursor-pointer faq-btn">
+                        <h3 class="text-lg font-semibold">Can I import data?</h3>
+                        <span class="text-xl">+</span>
+                    </button>
+                    <div class="faq-content hidden px-4 pb-4 text-gray-600">
+                        Most CRM systems allow easy data import from various sources like spreadsheets, other CRM platforms,
+                        and common business tools.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Image -->
+            <div class="relative" data-aos="fade-left">
+                <div class="bg-gradient-to-br from-yellow-400 to-orange-500 rounded-lg overflow-hidden transform transition-transform duration-500 hover:scale-105">
+                    <img src="https://images.pexels.com/photos/3756681/pexels-photo-3756681.jpeg"
+                        alt="Business professional" class="w-full h-full object-cover rounded-lg" />
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- JS Scripts -->
+    <script>
+        // Hamburger Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            mobileMenu.classList.toggle('flex');
+            mobileMenu.classList.toggle('flex-col');
+        });
+
+        // FAQ Toggle
+        const faqButtons = document.querySelectorAll(".faq-btn");
+        faqButtons.forEach(btn => {
+            btn.addEventListener("click", () => {
+                const content = btn.nextElementSibling;
+                const icon = btn.querySelector("span");
+                content.classList.toggle("hidden");
+
+                if (icon.textContent === "+") {
+                    icon.textContent = "−";
+                } else {
+                    icon.textContent = "+";
+                }
+            });
+        });
+    </script>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            duration: 800,
+            easing: 'ease-in-out',
+        });
+    </script>
+</body>
+</html>
